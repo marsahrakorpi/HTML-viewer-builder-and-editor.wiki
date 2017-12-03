@@ -19,7 +19,7 @@ Creating or editing an element will reflect any changes to the element dynamical
 Images are fully supported, with the option of uploading images from the user's local files or from a URL.
 ***
 
-![](https://i.imgur.com/v3GKjmf.png)
+![](https://i.imgur.com/5tNsqaC.png)
 
 All basic HTML body elements are supported.
 ***
