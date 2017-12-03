@@ -2,6 +2,8 @@ Object-Oriented Programming, Autumn 2017. A course in university to learn basic 
 
 This is a Java program to build basic HTML websites with only pressing buttons and setting basic element attributes (color, fonts, position, etc). No knowledge of HTML is required to build your own website.
 
+***
+
 # Libraries used in this project:
 <ul>
   <li><a href="https://commons.apache.org/proper/commons-io/">Apache Commons IO</a></li>
@@ -14,6 +16,8 @@ This is a Java program to build basic HTML websites with only pressing buttons a
 <li><a href="http://hamcrest.org/JavaHamcrest/">Java Hamcrest</a></li>
 <li><a href="https://mvnrepository.com/artifact/org.swinglabs.swingx">Java SwingX</a></li>
 </ul>
+
+***
 
 # Requirements to run
 ### [Java SE Runtime Envitonment 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
