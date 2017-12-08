@@ -28,30 +28,30 @@ The goal is to be able to create and fully customize a webpage using only simple
 
 # Issues
 
-### 1920x1080 and lower resolutions dialog locations and sizes
+### 1. 1920x1080 and lower resolutions dialog locations and sizes
 **The program was developed on a 2560x1440 display, and catching all 1920x1080 and lower resolution display issues is difficult.**
 There are some issues with dialogs being weird sizes and being created in weird locations, even though they should be getting created in screenWidth/2, screenHeight/2 and +- dialogWidth/2, dialogHeight/2. The issue only appears in resolutions of 1920x1080 and lower. 2560x1440 works as intended.
 
-### Element tree drag-and-drop
+### 2. Element tree drag-and-drop
 
 Currently majorly buggy, as creating and destroying divs is proving to be a very hard issue to work with.
 
-### Temp directory deletion
+### 3. Temp directory deletion
 
 Currently around 15% of the time, temp directories are not deleted properly. All files inside the directories are deleted, but the directories themselves remain. Most of the time they delete themselves properly.
 
-### Deletion hook will delete the entire user's project directory
+### 4. Deletion hook will delete the entire user's project directory
 
 Due to the random nature of Java threading, calling for temp file deletion in the shutdown hook will occasionally delete the temp files before the program has saved the temp files to the user's project folder. This will result in the program deleting the user's project folder and then saving null into the user's project folder. 
 
-### Editing <head>
+### 5. Editing <head>
 
 Currently not possible. Will be looked into later.
 
-### Editing the CSS rules of body
+### 6. Editing the CSS rules of body
 
 Currently not possible. Will be looked into later. 
 
-### MongoDB missing entries for some html elements
+### 7. MongoDB missing entries for some html elements
 
 (╯°□°）╯︵ ┻━┻
