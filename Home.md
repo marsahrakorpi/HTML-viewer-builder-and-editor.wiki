@@ -58,6 +58,6 @@ Currently not possible. Will be looked into later.
 
 (╯°□°）╯︵ ┻━┻
 
-### 8. Developer is the issue
+### 8. The developer is the issue
 
 (ノಠ益ಠ)ノ彡┻━┻
