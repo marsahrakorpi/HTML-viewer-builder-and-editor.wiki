@@ -43,7 +43,7 @@ attrObj = object.getJSONArray("attributes");
 ### JavaFX
 
 [About JavaFX WebView](https://docs.oracle.com/javafx/2/webview/jfxpub-webview.htm).<br>
-JavaFX WebView basically adds a web browser into a Java application. It is very much possible to normally browse the web with the current JavaFX WebView implementation in this program, however it has been disabled. 
+JavaFX WebView basically adds a web browser into a Java application. It is very much possible to normally browse the web with the current JavaFX WebView implementation in this program, however it has been made difficult because the address bar was not implemented. Adding an \<a> tag and directing it to a website will work fine, however \<a> tags do not function in the program yet :( . 
 
 ```java
 	public static WebView webView;
