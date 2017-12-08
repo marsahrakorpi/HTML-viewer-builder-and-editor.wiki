@@ -17,7 +17,7 @@ The listeners package has most of the listeners used in this project. Some liste
 
 **The MongoDB user has READ ONLY privileges. Making changes to the db with this user is not possible.**
 
-The initial entries to the MongoDB were cretaed by running a script using the [jsoup: Java HTML Parser](https://jsoup.org/) library's [Jsoup.connect(String url) method](https://jsoup.org/apidocs/org/jsoup/Jsoup.html#connect-java.lang.String-) that ran through the [W3Schools HTML Reference](https://www.w3schools.com/tags/ref_byfunc.asp) and inserted documents into the database. This created a \<tag>New Element<\/tag> entry in the database, which would then have to be manually altered to include the element specific attributes.
+The initial entries to the MongoDB were created by running a script using the [jsoup: Java HTML Parser](https://jsoup.org/) library's [Jsoup.connect(String url) method](https://jsoup.org/apidocs/org/jsoup/Jsoup.html#connect-java.lang.String-) that ran through the [W3Schools HTML Reference](https://www.w3schools.com/tags/ref_byfunc.asp) and inserted documents into the database. This created a \<tag>New Element<\/tag> entry in the database, which would then have to be manually altered to include the element specific attributes.
 
 Sadly, the script has been lost somewhere. It was just a one-time runnable thing anyway. For more information on the MongoDB implementation, see the [Wiki page about MongoDB](https://github.com/Gizwiz/HTML-viewer-builder-and-editor/wiki/MongoDB) 
 
