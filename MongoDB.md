@@ -211,7 +211,7 @@ Here is an example of an incomplete database entry:
 }
 ```
 
-As can be noted here, the tag \<br>New Element<\/br> makes no sense, and will be incorrectly interpreted by the program. It will still be able to create the tag and it should display fine, because the [jsoup: Java HTML Parser](https://jsoup.org/) library is capable of handling invalid HTML.  It will, however, create text after the \<br> saying "new element" and add another <br> after, because jsoup is trying to figure out what's going on with the HTML
+As can be noted here, the tag \<br>New Element<\/br> makes no sense, and will be incorrectly interpreted by the program. It will still be able to create the tag and it should display fine, because the [jsoup: Java HTML Parser](https://jsoup.org/) library is capable of handling invalid HTML.  It will, however, create text after the \<br> saying "new element" and add another \<br> after, because jsoup is trying to figure out what's going on with the HTML
 
 ***
 
