@@ -29,7 +29,7 @@ The goal is to be able to create and fully customize a webpage using only simple
 # Issues
 
 ### 1. 1920x1080 and lower resolutions dialog locations and sizes
-**The program was developed on a 2560x1440 display, and catching all 1920x1080 and lower resolution display issues is difficult.**
+**The program was developed on a 2560x1440 display, and catching all 1920x1080 and lower resolution display issues is difficult.**<br>
 There are some issues with dialogs being weird sizes and being created in weird locations, even though they should be getting created in screenWidth/2, screenHeight/2 and +- dialogWidth/2, dialogHeight/2. The issue only appears in resolutions of 1920x1080 and lower. 2560x1440 works as intended.
 
 ### 2. Element tree drag-and-drop
