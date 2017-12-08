@@ -54,6 +54,10 @@ Currently not possible. Will be looked into later.
 
 Currently not possible. Will be looked into later. 
 
-### 7. MongoDB missing entries for some html elements
+### 7. MongoDB missing entries for some HTML elements
 
 (╯°□°）╯︵ ┻━┻
+
+### 8. Developer is the issue
+
+(ノಠ益ಠ)ノ彡┻━┻
