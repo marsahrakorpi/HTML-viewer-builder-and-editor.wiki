@@ -2,7 +2,7 @@
 
 ## Requires
 ### [Java SE Runtime Environment 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
-**Download and install JRE8 or the program will not run**. May work on older versions of java, but has not been tested.
+**Download and install JRE8 or later, or the program will not run**. May work on older versions of java, but has not been tested.
 
 ## Download the .jar
 ### [Latest Version Here](https://github.com/Gizwiz/HTML-viewer-builder-and-editor/releases)
