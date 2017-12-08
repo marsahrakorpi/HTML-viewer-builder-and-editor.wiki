@@ -218,6 +218,10 @@ As can be noted here, the tag \<br>New Element<\/br> makes no sense, and will be
 An abridged version of parsing the .json respone from the database:
 
 ```java
+
+JSONArray attrObj;
+JSONObject object = new JSONObject(doc.toJson());
+
 attrObj = object.getJSONArray("attributes");
     for (int i = 0; i < attrObj.length(); i++) {
 	JSONObject objectFromArray = attrObj.getJSONObject(i);
