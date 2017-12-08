@@ -30,6 +30,10 @@ MongoCollection<Document> elementsCollection = db.getCollection("elements");
 
 **Parsing JSON from MongoDB in extreme shortform, super abridged**
 ```java
+
+JSONArray attrObj;
+JSONObject object = new JSONObject(doc.toJson());
+
 attrObj = object.getJSONArray("attributes");
     for (int i = 0; i < attrObj.length(); i++) {
 	JSONObject objectFromArray = attrObj.getJSONObject(i);
