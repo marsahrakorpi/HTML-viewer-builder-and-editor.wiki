@@ -44,3 +44,14 @@ Currently around 15% of the time, temp directories are not deleted properly. All
 
 Due to the random nature of Java threading, calling for temp file deletion in the shutdown hook will occasionally delete the temp files before the program has saved the temp files to the user's project folder. This will result in the program deleting the user's project folder and then saving null into the user's project folder. 
 
+### Editing <head>
+
+Currently not possible. Will be looked into later.
+
+### Editing the CSS rules of body
+
+Currently not possible. Will be looked into later. 
+
+### MongoDB missing entries for some html elements
+
+(╯°□°）╯︵ ┻━┻
