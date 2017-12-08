@@ -15,6 +15,8 @@ The listeners package has most of the listeners used in this project. Some liste
 
 ### MongoDB
 
+**The MongoDB user has READ ONLY privileges. Making changes to the db with this user is not possible.**
+
 **Connecting to the MongoDB**
 ```java
 MongoClient mongoClient = new MongoClient(new MongoClientURI("mongodb://user:password@ds151024.mlab.com:51024/htmlelements"));
