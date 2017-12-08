@@ -2,8 +2,8 @@
 
 ## MongoDB
 
-More info about MongoDB can be found here: ["What is MongoDB?"](https://www.mongodb.com/what-is-mongodb).
-Library for MongoDB: [MongoDB Java Driver](https://mongodb.github.io/mongo-java-driver/)
+More info about MongoDB can be found here: ["What is MongoDB?"](https://www.mongodb.com/what-is-mongodb).<br>
+Library for MongoDB: [MongoDB Java Driver](https://mongodb.github.io/mongo-java-driver/).<br>
 Cloud hosting with [mLab](https://mlab.com/).
 
 ## Why MongoDB?
@@ -18,7 +18,7 @@ As is explained at ["What is MongoDB?"](https://www.mongodb.com/what-is-mongodb)
 
 - MongoDB stores data in flexible, JSON-like documents, meaning fields can vary from document to document and data structure can be changed over time
 
-This works extremely well with HTML elements, because they do not share the same attributes as one another. Every element has its own specific attributes, and handling this in an SQL database is a pain. This is why a NoSQL database works perfectly, because every single element can have a varying amount and types of attributes. 
+This works extremely well with HTML elements, because they do not share the same attributes as one another. Every element has its own specific attributes, and handling this in a relational SQL database is not a logical option. This is why a NoSQL database works perfectly, because every single element can have a varying amount and types of attributes. 
 
 The other option that was considered for this project was [Apache CouchDB](http://couchdb.apache.org/). However, Mongo was a bit better with readily available hosting through [mLab](https://mlab.com/).
 
