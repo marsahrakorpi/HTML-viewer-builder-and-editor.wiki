@@ -10,7 +10,7 @@ This program is aimed at people who do not know any HTML/CSS, and it is used to 
 
 # Currently
 
-This project is currently a proof of concept. It has a lot of unfinished functionality, and it has a few major bugs. However, all of the core functionality exists and works, with a few exceptions. 
+This project is currently a proof of concept. It has a lot of unfinished content, and it has a few major bugs. However, all of the core functionality exists and works, with a few exceptions. 
 
 Dragging and dropping elements in the element tree is very, very, buggy. Creating, nesting and removing divs by dragging elements on top of each other proved to be extremely difficult, and proved to be buggy even after over two weeks of development time. This is a major area of improvement.
 
