@@ -1,4 +1,4 @@
-## About HTML Editor
+# About HTML Editor
 
 Object-Oriented Programming, Autumn 2017. A course in university to learn basic Java programming and how to use Swing components.
 
@@ -8,7 +8,7 @@ This program is aimed at people who do not know any HTML/CSS, and it is used to 
 
 ---
 
-## Currently
+# Currently
 
 This project is currently a proof of concept. It has a lot of unfinished functionality, and it has a few major bugs. However, all of the core functionality exists and works, with a few exceptions. 
 
@@ -20,7 +20,27 @@ Creating a new HTML element requests information from a Mongo database, which do
 
 ---
 
-## Future
+# Future
 
 The goal is to be able to create and fully customize a webpage using only simple buttons and menus. Basic Javascript can be added to make the page dynamic, and all HTML elements will be properly supported with correct database entries.
+
+***
+
+# Issues
+
+### 1920x1080 and lower resolutions dialog locations and sizes
+**The program was developed on a 2560x1440 display, and catching all 1920x1080 and lower resolution display issues is difficult.**
+There are some issues with dialogs being weird sizes and being created in weird locations, even though they should be getting created in screenWidth/2, screenHeight/2 and +- dialogWidth/2, dialogHeight/2. The issue only appears in resolutions of 1920x1080 and lower. 2560x1440 works as intended.
+
+### Element tree drag-and-drop
+
+Currently majorly buggy, as creating and destroying divs is proving to be a very hard issue to work with.
+
+### Temp directory deletion
+
+Currently around 15% of the time, temp directories are not deleted properly. All files inside the directories are deleted, but the directories themselves remain. Most of the time they delete themselves properly.
+
+### Deletion hook will delete the entire user's project directory
+
+Due to the random nature of Java threading, calling for temp file deletion in the shutdown hook will occasionally delete the temp files before the program has saved the temp files to the user's project folder. This will result in the program deleting the user's project folder and then saving null into the user's project folder. 
 
